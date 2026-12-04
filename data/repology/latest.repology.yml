@@ -1,10 +1,12 @@
-- repo: scoop
-  subrepo: main
-  binname: gifski
+- repo: nix_stable_24_11
+  srcname: gifski
   visiblename: gifski
-  version: 1.34.0
+  version: 1.32.0
   origversion: null
-  status: newest
+  status: outdated
+  summary: GIF encoder based on libimagequant (pngquant)
+  maintainers:
+    - figsoda@pm.me
   licenses:
     - AGPL-3.0-or-later
 - repo: alpine_3_18
@@ -260,17 +262,6 @@
     - figsoda@pm.me
   licenses:
     - AGPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: gifski
-  visiblename: gifski
-  version: 1.32.0
-  origversion: null
-  status: outdated
-  summary: GIF encoder based on libimagequant (pngquant)
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - AGPL-3.0-or-later
 - repo: nix_stable_25_05
   srcname: gifski
   visiblename: gifski
@@ -304,7 +295,7 @@
     - fallback-mnt-nix@repology
   licenses:
     - AGPL-3.0-or-later
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: gifski
   visiblename: gifski
   version: 1.34.0
@@ -315,15 +306,15 @@
     - fallback-mnt-nix@repology
   licenses:
     - AGPL-3.0-or-later
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: gifski
-  binname: gifski
   visiblename: gifski
   version: 1.34.0
-  origversion: 1.34.0-3
+  origversion: null
   status: newest
-  summary: GIF encoder based on libimagequant (pngquant). Squeezes maximum possible quality from the awful GIF format.
+  summary: GIF encoder based on libimagequant (pngquant)
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - AGPL-3.0-or-later
 - repo: pkgsrc_2026_2
@@ -362,6 +353,15 @@
     - pkgsrc-users@netbsd.org
   categories:
     - graphics
+- repo: scoop
+  subrepo: main
+  binname: gifski
+  visiblename: gifski
+  version: 1.34.0
+  origversion: null
+  status: newest
+  licenses:
+    - AGPL-3.0-or-later
 - repo: solus
   srcname: gifski
   binname: gifski
