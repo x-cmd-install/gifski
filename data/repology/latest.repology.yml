@@ -413,6 +413,18 @@
   summary: GIF encoder based on libimagequant
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: gifski-git
+  binname: gifski-git
+  visiblename: gifski-git
+  version: 0.10.2.r3.g04e4723
+  origversion: 0.10.2.r3.g04e4723-1
+  status: rolling
+  summary: GIF encoder based on libimagequant (pngquant, gifquant?). Squeezes maximum possible quality from the awful GIF format
+  maintainers:
+    - phw@aur
+  licenses:
+    - AGPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: gifski
@@ -426,12 +438,3 @@
     - orphan@voidlinux.org
   licenses:
     - AGPL-3.0-only
-- repo: wikidata
-  srcname: Q122375804
-  visiblename: Gifski
-  version: 1.34.0
-  origversion: null
-  status: newest
-  summary: GIF encoder
-  licenses:
-    - GNU Affero General Public License, version 3.0 or later
