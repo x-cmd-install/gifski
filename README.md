@@ -30,9 +30,9 @@ Overall score: **2.8 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (3/10) — Found 10/28 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,752 · **Forks**: 186 · **Open issues**: 225 · **Contributors**: 30
+- **Stars**: 5,757 · **Forks**: 186 · **Open issues**: 225 · **Contributors**: 30
 
 ## Totals (cumulative)
 
@@ -58,30 +58,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 1 | 0 | 2 | 0 |
-| 360d | 2026-01-03 | 0 | 4 | 2 | 4 | 9 | 7 |
-| last720d | 2025-01-08 | 2 | 12 | 2 | 13 | 14 | 32 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 360d | 2026-01-04 | 0 | 4 | 2 | 4 | 9 | 7 |
+| last720d | 2025-01-09 | 2 | 12 | 2 | 13 | 14 | 32 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [gifski-1.34.0.tar.xz](https://github.com/ImageOptim/gifski/releases/download/1.34.0/gifski-1.34.0.tar.xz) | 14.1 MiB | `other` |
-
-## Distribution status
-
-Reported by **38** distros on [repology.org](https://repology.org/project/gifski). **25** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.34.0` | ✅ latest |
-| Homebrew | `1.34.0` | ✅ latest |
-| Nix unstable | `1.34.0` | ✅ latest |
-| Void | `1.34.0` | ✅ latest |
-| Alpine edge | `1.34.0` | ✅ latest |
 
 ## Improve this data
 
@@ -92,4 +80,4 @@ Install metadata for gifski lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:58Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:13:36Z._
